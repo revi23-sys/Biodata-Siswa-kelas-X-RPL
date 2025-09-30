@@ -1,0 +1,49 @@
+ /* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #007FFF;
+  color: black;
+}
+ body {
+    font-size: 15pt;
+}
+.header,.footer{
+    background:#0053E2;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid#0059D5;
+}
+.container{
+    display: flex;
+    min-height: 400px;
+}
+.sidebar{
+    background: #FFFFFF;
+    width: 25%;
+}
+.content{
+    background: #FFFFFF;
+    flex: 1 ;
+    padding: 70px;
+    
+}
+.sidebar a {
+    background:blue;
+    padding: 29px;
+    margin-bottom: 17px;
+    text-align: center;
+    border:2px solid #000000;
+    display: block;
+    text-decoration: none;
+    color:  white;
+}
